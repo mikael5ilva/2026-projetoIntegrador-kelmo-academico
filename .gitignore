@@ -1,0 +1,18 @@
+# Node
+node_modules/
+npm-debug.log
+
+# Java
+target/
+build/
+*.log
+
+# Docker volumes
+volumes/
+*.sql
+
+# Env
+.env
+
+# OS
+.DS_Store
